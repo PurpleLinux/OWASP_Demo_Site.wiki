@@ -4,7 +4,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ## Semana 1
 
-## Semana 2
+## Semana 2: Agile User Stories
 
 | ID  | NAME |
 | ------------- | ------------- |
