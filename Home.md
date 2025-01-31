@@ -7,7 +7,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 ## Semana 2: Agile User Stories
 
 | ID  | NAME | SUMMARY | DETAILS |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | UH01  | Nav Bar | As a visitor, I want a navigation bar, so that I can quickly switch between pages | A navigation bar that include the home button and a drop down for each of the OWASP Top 10 vulnerabilities |
 | UH02  | Next & Back Buttons | As a visitor, I want 'Next' and 'Previous' buttons for each OWASP vulnerability, so that seamlessly move forward and backwards  | Buttons to navigate to the next and previous OWASP Top 10 vulnerability |
 | UH03  | Home Page | As a visitor, I want home page that shows the basic details of the site and the creator, so that I may quickly assess her abilities | Home page with a $whoami, a purpose statement, and a summary of the OWASP Top 10 |
