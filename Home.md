@@ -8,17 +8,17 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 | ID  | NAME |
 | ------------- | ------------- |
-| UH01  | Content Cell  |
-| UH02  | Content Cell  |
-| UH03  | Content Cell  |
-| UH04  | Content Cell  |
-| UH05  | Content Cell  |
-| UH06  | Content Cell  |
-| UH07  | Content Cell  |
-| UH08  | Content Cell  |
-| UH09  | Content Cell  |
-| UH10  | Content Cell  |
-| UH11  | Content Cell  |
+| UH01  | As a visitor, I want a navigation bar, so that I can quickly switch between pages  |
+| UH02  | As a visitor, I want 'Next' and 'Previous' buttons for each OWASP vulnerability, so that seamlessly move forward and backwards  |
+| UH03  | As a visitor, I want home page that shows the basic details of the site and the creator, so that I may quickly assess her abilities |
+| UH04  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH05  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH06  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH07  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH08  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH09  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH10  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
+| UH11  | As a [ type of user ], I want [ an action ], so that [ some reason ]  |
 
 ## Semana 3
 
