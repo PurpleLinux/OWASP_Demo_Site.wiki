@@ -6,6 +6,11 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ## Semana 2
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ## Semana 3
 
 ## Semana 4
